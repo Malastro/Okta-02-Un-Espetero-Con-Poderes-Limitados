@@ -1,5 +1,12 @@
 # Okta 02 — Un espetero con poderes limitados
 
+## Resumen
+
+- **Problema:** Un responsable necesitaba gestionar a su equipo sin ser administrador de toda la organización.
+- **Solución:** Rol de administrador personalizado en Okta, limitado a los usuarios de su negocio mediante un Resource Set.
+- **Resultado:** El responsable solo veía y editaba a su equipo. La prueba descubrió un riesgo: al cambiar un atributo podía meter a un usuario en un grupo que no administraba.
+- **Límites:** Las restricciones se comprobaron en la consola, no mediante la API.
+
 ## 1. Descripción del proyecto
 
 Este laboratorio está inspirado en el episodio 7x04 de *La que se avecina*: **«Un espetero-hostelero, una agonía rural y unas gotitas de burundanga»**.
