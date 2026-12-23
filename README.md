@@ -9,7 +9,7 @@
 
 ## 1. Descripción del proyecto
 
-Este laboratorio está inspirado en el episodio 7x04 de *La que se avecina*: **«Un espetero-hostelero, una agonía rural y unas gotitas de burundanga»**.
+Este laboratorio está inspirado en el episodio 7x04 de *La que se avecina*.
 
 Fermín Trujillo, el espetero más peculiar de Mirador de Montepinar, se pone al frente del Max & Henry dispuesto a demostrar que también puede triunfar en el mundo de la hostelería. Para darle un impulso al negocio, decide organizar una fiesta de Halloween que termina convirtiéndose en un auténtico descontrol.
 
@@ -616,7 +616,7 @@ Fermín Trujillo ya puede gestionar al personal del Max & Henry sin convertirse 
 
 ### Referencia del episodio
 
-- [La que se avecina — Temporada 7, episodio 4: «Un espetero-hostelero, una agonía rural y unas gotitas de burundanga»](https://www.formulatv.com/series/la-que-se-avecina/capitulos/15310/)
+- [La que se avecina — Temporada 7, episodio 4](https://www.formulatv.com/series/la-que-se-avecina/capitulos/15310/)
 
 ### Laboratorio relacionado
 
